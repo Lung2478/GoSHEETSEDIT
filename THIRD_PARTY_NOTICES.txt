@@ -1,0 +1,35 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+GoSHEETSEDIT incorporates or relies upon the following third-party open-source components:
+
+1. SQLite (embedded via Python 3.12 sqlite3)
+   License: Public Domain (https://www.sqlite.org/copyright.html)
+
+2. Python 3.12 Runtime
+   License: Python Software Foundation License Version 2 (PSF-2.0)
+
+3. pywebview
+   License: BSD-3-Clause (https://github.com/r0x0r/pywebview)
+
+4. lxml (with libxml2 / libxslt)
+   License: BSD-3-Clause / MIT (https://lxml.de/)
+
+5. Pillow (PIL Fork)
+   License: MIT-CMU (HPND) (https://python-pillow.org/)
+
+6. pythonnet / clr_loader
+   License: MIT License
+
+7. React / React DOM / Vite
+   License: MIT License
+
+8. lucide-react
+   License: ISC License
+
+9. PyInstaller (Packaging Bootloader)
+   License: GPL-2.0-or-later with PyInstaller Bootloader Exception
+   (Permits bundling proprietary executables without copyleft obligation on user code.)
+
+INDEPENDENT TRADEMARKS
+Microsoft, Microsoft Office, Microsoft Excel, and Windows are trademarks of Microsoft Corporation.
+Google, Google Workspace, and Google Sheets are trademarks of Google LLC.
+GoXEDIT and GoSHEETSEDIT are independent projects and are not affiliated with or endorsed by either company.

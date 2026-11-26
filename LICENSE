@@ -1,0 +1,35 @@
+GoSHEETSEDIT Standard Edition — Proprietary Freeware End-User License Agreement (EULA)
+Copyright (c) 2026 GoXEDIT Project (Lung2478). All Rights Reserved.
+
+1. GRANT OF FREE LICENSE (PERSONAL & INTERNAL ENTERPRISE USE)
+This free license covers personal and internal enterprise use of the Standard Edition.
+If your organization requires OEM embedded integration, dedicated custom development,
+enterprise-scale legacy document rebuilding consulting, or dedicated technical support
+and SLA, please contact GoXEDIT Official for a Commercial License.
+
+You are granted a non-exclusive, non-transferable, royalty-free license to download
+and run the compiled GoSHEETSEDIT Standard Edition executable (including its built-in
+Headless CLI) for:
+- Personal daily spreadsheet authoring, CSV recovery, and reporting;
+- Internal enterprise employee editing and internal automated batch processing of
+  your organization's own internal files.
+
+2. RESTRICTIONS (COMMERCIAL LICENSE REQUIRED)
+Without a separate written Commercial License from GoXEDIT Project (Lung2478), you may NOT:
+(a) Redistribute, resell, sublicense, white-label, or OEM-embed the executable;
+(b) Operate external paid or public cloud SaaS, API, or document-conversion services
+    powered by GoSHEETSEDIT;
+(c) Reverse engineer, decompile, disassemble, or extract source code from the binary;
+(d) Remove or alter GoXEDIT / GoSHEETSEDIT brand names, trademarks, or notices.
+
+3. SEPARATE MIT AI OPERATION INTERFACES
+Public AI integration files located exclusively under `interfaces/` are licensed
+separately under the MIT License (`LICENSE-INTERFACES`). That MIT license applies ONLY
+to those integration wrappers/specs and never to the compiled GoSHEETSEDIT executable.
+
+4. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+THE SOFTWARE AND HEADLESS CLI ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR
+ERROR-FREE CONVERSION. ALWAYS KEEP AN INDEPENDENT BACKUP OF ORIGINAL FILES BEFORE
+RUNNING BATCH CONVERSIONS OR AI AUTOMATION. IN NO EVENT SHALL THE COPYRIGHT HOLDER
+BE LIABLE FOR ANY DATA LOSS, FORMATTING VARIANCE, OR CONSEQUENTIAL DAMAGES.
