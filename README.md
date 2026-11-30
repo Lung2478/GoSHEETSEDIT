@@ -1,4 +1,4 @@
-# GoSHEETSEDIT (`[XS]`) — Official Release & Public AI Operation Interface
+# GoSHEETSEDIT (`[XS]`) — Official Release & Public AI Operation Interface (`v1.3.0`)
 
 > **Microsoft Excel & Google Sheets Intersection-Compatible Offline Desktop Spreadsheet**
 > Part of the **GoXEDIT** Business Document Suite (`GoMDEDIT` | `GoSLIDEEDIT` | `GoDOCXEDIT` | `GoSHEETSEDIT`)
@@ -6,25 +6,52 @@
 
 ---
 
-## Status: Specification & v1.0 In Active Development
+## Status: `v1.3.0` Released (Full 9-Domain Cross-Platform Intersection Edition)
 
-**GoSHEETSEDIT** is currently in active v1.0 engineering development. This public repository serves as:
-1. The official **Wishing Wall & Feature Feedback Hub** (bidirectionally synced with [goxedit.com](https://www.goxedit.com)).
-2. The upcoming distribution home for **GitHub Releases** (`GoSHEETSEDIT.exe`, bilingual interactive `.xlsx` Quick Start Manuals, and `SHA256SUMS.txt`).
-3. The upcoming home of the **Official Public AI Operation Interface** (`docs/AI_CLI_REFERENCE.md`, `interfaces/skills/gosheetsedit-operator/SKILL.md`, zero-dependency Python MCP Server, and batch automation examples under MIT License).
+**GoSHEETSEDIT `v1.3.0`** is a 100% offline, single-file portable Windows desktop spreadsheet (`GoSHEETSEDIT.exe`, **`23.22 MB`**) powered by an embedded **SQLite hybrid engine**, **Formula DAG recalculation engine**, and **HTML5 Canvas 2D virtualized grid**.
+
+This public repository serves as:
+1. The official **GitHub Releases** distribution hub (`GoSHEETSEDIT.exe`, bilingual interactive `.xlsx` Quick Start Manuals, and `SHA256SUMS.txt`).
+2. The official **Wishing Wall & Feature Feedback Hub** (bidirectionally synced with [goxedit.com](https://www.goxedit.com)).
+3. The home of the **Official Public AI Operation Interface** (MIT Licensed):
+   - Headless CLI Specification: [docs/AI_CLI_REFERENCE.md](./docs/AI_CLI_REFERENCE.md)
+   - Agent Skill: [interfaces/skills/gosheetsedit-operator/SKILL.md](./interfaces/skills/gosheetsedit-operator/SKILL.md)
+   - Zero-Dependency Python stdio MCP Server: [interfaces/mcp/gosheetsedit_mcp.py](./interfaces/mcp/gosheetsedit_mcp.py)
+   - Bilingual Quick Start Manuals: [繁體中文手冊](./docs/Quick_Start_Manual_zh-TW.md) | [English Manual](./docs/Quick_Start_Manual_en.md)
 
 ---
 
-## Planned v1.0 Highlights
-- **Microsoft Excel & Google Sheets Intersection Compatibility**: Default `.xlsx` storage with strict 15 safe fonts, classic cross-platform formula whitelist (plus opt-in modern intersection formulas with automatic `_xlfn.` handling), and Non-Overwrite Protection for external workbooks.
-- **High-Speed Offline Engine**: Embedded SQLite hybrid storage & indexing paired with a custom HTML5 Canvas 2D virtualized grid for smooth 100K-row business reports in one portable offline Windows executable.
-- **Community Wishing Wall Priorities Included in v1.0**:
-  - Freeze Top Row & First Column (`wish-xs-1`)
-  - Conditional Formatting: threshold/text highlights, gradient color scales, and in-cell data bars (`wish-xs-1`)
-  - Dropdown Data Validation lists (`wish-xs-1`)
-  - Legacy CSV Chinese Encoding Auto-Detection (Big5 / UTF-8 without BOM) & One-Click Save As `.xlsx` (`wish-xs-2`)
-- **GoXEDIT Suite Interoperability**: Lossless range and chart transfer across `GoMDEDIT`, `GoDOCXEDIT`, and `GoSLIDEEDIT`.
-- **Native AI Collaboration**: Windowless Headless CLI (`info`, `audit`, `convert`, `batch`, `query`), Agent Skill, and zero-dependency MCP Server.
+## `v1.3.0` Key Capabilities (Microsoft Excel & Google Sheets Intersection)
+
+- **High-Speed SQLite + Canvas 2D Virtual Grid**:
+  - Sparse SQLite storage (`WITHOUT ROWID`) with automatic `%TEMP%` WAL spill above 50,000 cells, C-speed indexed pushdown, and non-intrusive read-only **SQL Data Accelerator** (100,000-row aggregation and AutoFilter in milliseconds).
+  - HiDPI 2D Canvas grid with 4-quadrant Freeze Panes (`wish-xs-1`), merged cell spanning, borders (`thin`/`medium`/`double`/`dashed`/`dotted`), wrap text, vertical alignment, negative-red accounting formats, hyperlinks, Format Painter, Smart Autofill, Paste Special, and independent 25%–200% zoom.
+- **Full Conditional Formatting & Data Validation (`wish-xs-1`)**:
+  - Rule Manager with priority reordering covering numeric comparisons, text/blank/date rules, 2/3-color gradient scales, emerald data bars, custom formula rules, and cross-platform `COUNTIF` duplicate/unique highlighting.
+  - Dropdown lists (fixed CSV or cell range), integer/decimal/date/text-length/custom-formula validation with **Stop** rejection modal or **Warning** corner badge.
+- **Business Data Tools, SQLite Pivot Tables & Outline**:
+  - Interactive AutoFilter Header Popup (100K-row SQLite `GROUP BY` unique values + condition filters), Multi-Level Custom Sort, Remove Duplicates (with Undo), Text to Columns wizard (delimiter / fixed width), and Row/Column Grouping & Outline.
+  - **SQLite Dual-Layer OpenXML Pivot Tables**: Millisecond cross-tab aggregation (`sum`/`count`/`average`/`min`/`max`) with standard OpenXML pivot cache/table round-trip for Excel & Google Sheets.
+- **Dual-Mode Formula Engine, Named Ranges & Autocomplete**:
+  - **127 Classic Intersection Functions** (Excel 2016+ & Google Sheets zero `#NAME?` default) plus **Opt-In Modern Intersection Mode** (`XLOOKUP`, `XMATCH`, `IFS`, `SWITCH`, `TEXTJOIN`, `MAXIFS`, `MINIFS`, plus dynamic arrays `FILTER`, `SORT`, `UNIQUE`, `SORTBY`, `SEQUENCE`, `LET` with `#SPILL!` detection and automatic `_xlfn.` / dynamic-array metadata export).
+  - Workbook & sheet-scoped **Named Ranges** (Name Manager + Name Box dropdown) and interactive **Formula Autocomplete** with bilingual syntax hints.
+- **8-Type Live Cross-Platform Charts & GoXEDIT Suite Interoperability**:
+  - Clustered Bar/Column, Stacked & 100% Stacked Bar/Column, Line, Area, Pie/Donut, XY Scatter, and Dual-Axis Combo charts with live auto-refresh, drag-to-resize, property editor, and 300 DPI PNG + `GoXEDIT_TRANSFER_V1` bidirectional copy/paste across `GoMDEDIT`, `GoDOCXEDIT`, and `GoSLIDEEDIT` (editable native vector charts).
+- **Cell Notes, Sheet Protection, Legacy CSV Recovery & Advanced Print**:
+  - Classic yellow sticky **Cell Notes** (OpenXML comments + VML), Sheet tab drag-reorder & right-click management (duplicate, hide/unhide, tab colors, gridlines toggle), and optional SHA-512 password **Sheet Protection** with cell-level lock/unlock.
+  - Automatic **Legacy Big5/CP950 CSV Mojibake Recovery** (including 許功蓋 backslash-byte safety) with Non-Overwrite Protection (`wish-xs-2`).
+  - Advanced Print & Watermark PDF Setup: Repeat Print Titles, Print Area, Manual Row/Col Page Breaks, Margins, Print Gridlines/Headings, and Header/Footer tokens (`&P`/`&N`/`&F`/`&D`).
+
+---
+
+## Download & SHA-256 Verification
+
+1. Download `GoSHEETSEDIT.exe`, `Quick_Start_Manual_zh-TW.xlsx`, `Quick_Start_Manual_en.xlsx`, and `SHA256SUMS.txt` from the [GitHub Releases](https://github.com/Lung2478/GoSHEETSEDIT/releases/latest) page.
+2. Verify file integrity in Windows PowerShell:
+   ```powershell
+   Get-FileHash .\GoSHEETSEDIT.exe -Algorithm SHA256
+   ```
+3. Compare the output against `SHA256SUMS.txt`. Double-click `GoSHEETSEDIT.exe` to launch directly — zero installation, zero internet access required.
 
 ---
 
