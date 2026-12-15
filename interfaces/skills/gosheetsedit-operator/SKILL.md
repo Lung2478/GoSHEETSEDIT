@@ -61,5 +61,5 @@ Summarize `summary.total`, `summary.needsAttention`, `summary.csvRecovered`, `su
 Report `summary.totalIssues`, `summary.formulaErrors`, and `summary.compatNotices`.
 
 ## 4. Reference & License
-- Full CLI / MCP schemas and Excel & Google Sheets intersection rules: `interfaces/AI_INTERFACE.md`.
-- Licensed under **Apache License 2.0** (`LICENSE`, `NOTICE`).
+- Version: `v2.1.0` — Full CLI / MCP schemas and Excel & Google Sheets intersection rules: `interfaces/AI_INTERFACE.md`.
+- Distributed under **Apache License 2.0** (`LICENSE`, `NOTICE`, `THIRD_PARTY_NOTICES.txt`).

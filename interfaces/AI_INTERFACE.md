@@ -1,9 +1,9 @@
 # GoSHEETSEDIT AI 自動化介面與內建 MCP 規格書
 # GoSHEETSEDIT AI Automation Interface & Built-in MCP Specification
 
-> **版本 / Version**：`1.4.0`  
-> **授權 / License**：Apache License 2.0 (`LICENSE`, `NOTICE`)  
-> **架構定位 / Model**：100% 離線單一執行檔（`GoSHEETSEDIT.exe`）直接內建 **Headless CLI** 與 **零依賴 `stdio` MCP Server（`GoSHEETSEDIT.exe mcp`）**，目標電腦無須安裝 Python 或 Node.js。
+> **版本 / Version**：`2.1.0`  
+> **授權 / License**：Apache License 2.0 (`LICENSE`, `NOTICE`, `THIRD_PARTY_NOTICES.txt`)  
+> **架構定位 / Model**：100% 離線單一執行檔（`GoSHEETSEDIT.exe`）直接內建 **Headless CLI** 與 **零依賴 `stdio` MCP Server（`GoSHEETSEDIT.exe mcp`）**，目標電腦不必安裝 Python 或 Node.js。
 
 ---
 

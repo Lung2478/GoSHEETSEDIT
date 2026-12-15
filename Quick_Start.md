@@ -1,5 +1,6 @@
 # GoSHEETSEDIT Quick Start / 快速上手指南
 
+> **版本 / Version**：`v2.1.0` | **授權 / License**：Apache License 2.0 (`LICENSE`, `NOTICE`)  
 > **語言導覽 / Language Navigation**：[繁體中文快速指南](#繁體中文快速指南) | [English Quick Start Guide](#english-quick-start-guide)
 
 ---
@@ -59,8 +60,8 @@
 ```
 
 ### 5. 隱私與授權
-* **離線隱私**：`GoSHEETSEDIT.exe` 不連線至任何遠端伺服器、不回傳任何遙測或使用紀錄；偏好設定僅存於本機 `%USERPROFILE%\.gosheetsedit\preferences.json`。
-* **開源授權**：本專案依 **Apache License 2.0** 釋出（詳見 `LICENSE`、`NOTICE` 與 `THIRD_PARTY_NOTICES.txt`）。
+* **完全離線**：`GoSHEETSEDIT.exe` 不連線至任何遠端伺服器，也不回傳遙測或使用紀錄；偏好設定僅存於本機 `%USERPROFILE%\.gosheetsedit\preferences.json`。
+* **授權與商標**：本發行套組與公開 AI 介面依 **Apache License 2.0** 授權釋出，個人與企業皆可免費使用；版權、商標保留與第三方元件聲明見 `LICENSE`、`NOTICE` 與 `THIRD_PARTY_NOTICES.txt`。
 
 ---
 
@@ -99,4 +100,4 @@
 
 ### 4. Privacy & License
 * **100% Offline**: No remote telemetry or cloud dependency. Preferences are stored locally at `%USERPROFILE%\.gosheetsedit\preferences.json`.
-* **License**: Released under the **Apache License 2.0** (`LICENSE`, `NOTICE`, `THIRD_PARTY_NOTICES.txt`).
+* **License & Trademarks**: Distributed under the **Apache License 2.0** for free personal and enterprise use (`LICENSE`, `NOTICE`, `THIRD_PARTY_NOTICES.txt`).
